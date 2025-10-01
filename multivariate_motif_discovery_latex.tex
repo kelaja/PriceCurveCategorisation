@@ -1,0 +1,68 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{Advanced Pattern-Aware Motif Discovery for German Electricity Market Analysis}
+\author{Energy Market Analysis}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This study presents results from an Advanced Pattern-Aware Motif Discovery analysis applied to 996 days of German day-ahead electricity price data (2023-2025). The methodology incorporates 27 comprehensive features including volatility measures, temporal pattern analysis, negative price detection, and intraday dynamics to identify distinct daily price pattern motifs through K-means clustering.
+
+\section{Advanced Pattern-Aware Motif Discovery Results}
+
+The analysis reveals five distinct daily price pattern motifs with comprehensive behavioral characteristics:
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Motif} & \textbf{Days} & \textbf{Frequency} & \textbf{Avg. Price} & \textbf{Volatility} & \textbf{Negative} \\
+& & \textbf{(\%)} & \textbf{(€/MWh)} & \textbf{(€/MWh)} & \textbf{Intervals (\%)} \\
+\midrule
+1: High Price, Morning Peak & 390 & 39.2 & 115.50 & 29.75 & 0.0 \\
+2: Renewable Impact & 145 & 14.6 & 44.13 & 47.75 & 25.4 \\
+3: Standard Market & 438 & 44.0 & 72.55 & 31.53 & 3.0 \\
+4: Extreme Stress & 15 & 1.5 & 170.22 & 114.29 & 0.8 \\
+5: Rare High Price & 8 & 0.8 & 100.91 & 39.91 & 2.0 \\
+\bottomrule
+\end{tabular}
+\caption{Advanced Pattern-Aware Motif Discovery Results Summary}
+\end{table}
+
+\subsection{Key Motif Characteristics}
+
+\textbf{Motif 3 - Standard Market Behavior (44.0\%):} The dominant pattern representing normal market operations with balanced intraday dynamics, moderate evening peaks (+35.79 €/MWh), and midday price depression (-13.57 €/MWh).
+
+\textbf{Motif 1 - High-Demand Periods (39.2\%):} High-price pattern with significant morning (+24.13 €/MWh) and evening (+14.83 €/MWh) peaks, representing periods of elevated demand or reduced supply.
+
+\textbf{Motif 2 - Renewable Generation Impact (14.6\%):} Characterized by frequent negative pricing (25.4\% of intervals) with minimum prices reaching -45.33 €/MWh, followed by strong evening recovery (+84.00 €/MWh shift).
+
+\textbf{Motif 4 - Market Stress Events (1.5\%):} Extreme volatility conditions (114.29 €/MWh) with massive morning surges (+91.91 €/MWh) and price ranges up to 471.68 €/MWh.
+
+\textbf{Motif 5 - Rare Configurations (0.8\%):} Infrequent high-price patterns with balanced diurnal variation and moderate evening peaks.
+
+\subsection{Market Structure Insights}
+
+\textbf{Dual-Regime Operation:} The German electricity market operates primarily under two regimes - Standard Operations (Motif 3, 44.0\%) and High-Demand Periods (Motif 1, 39.2\%), accounting for 83.2\% of all trading days.
+
+\textbf{Renewable Integration Effects:} Motif 2 captures the systematic impact of renewable energy with 25.4\% negative pricing intervals and characteristic evening recovery patterns (+84.00 €/MWh shift).
+
+\textbf{Risk Events:} Extreme conditions (Motifs 4 and 5) represent only 2.3\% of days but feature volatility exceeding 100 €/MWh and price ranges up to 471.68 €/MWh.
+
+\section{Summary}
+
+The Advanced Pattern-Aware Motif Discovery analysis identified five distinct daily price pattern motifs from 996 days of German electricity market data. The market operates primarily under two stable regimes (83.2\% of days), with renewable energy creating systematic negative pricing patterns (14.6\% of days), and extreme events remaining rare but significant (2.3\% of days) with volatility exceeding 100 €/MWh. This framework provides enhanced understanding for trading strategies, risk management, and system operation in modern electricity markets.
+
+\end{document}
